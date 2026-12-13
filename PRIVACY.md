@@ -12,7 +12,7 @@
 2. 检查 `git status --short --untracked-files=all`、`git diff --cached` 和全部待发布提交。忽略规则无法撤回已提交的内容。
 3. 运行离线测试和 `python tools/review.py --zip`。该工具比较路径白名单，检查常见密钥形态、邮件地址、IP、绝对路径和 URL，再从当前工作树逐个读取公开文件。ZIP 不包含 Git 历史、私有目录或构建输出。
 4. 解压到空目录重跑测试，人工复核文件名、文档、示例、域名、图片和提交者身份。静态规则无法识别所有昵称、编码形式和业务指纹。若有泄漏，先停止发布并撤销相关凭据。
-5. 本仓库尚未指定许可证。若计划允许他人复制、修改或分发，请由维护者确认授权条款。
+5. 确认发布包中包含 [MIT 许可证](LICENSE) 和版权声明。
 
 ## English
 
@@ -20,4 +20,4 @@ The offline demo uses synthetic fixtures. Live requests disclose the source IP t
 
 Optional accessibility access can expose on-screen content. The adapter compares digests in memory and stores change state and detection time locally. Window labels cannot authenticate a sender. Revoke access when unused. Desktop push sends the user key, application token, page URL and alert text to Pushover only with `--live --push`.
 
-Keep private configuration in the ignored local directory. Never embed secrets in APKs. Before publishing, review staged changes, commit identity and history. Run `python tools/review.py --zip`, inspect the archive and test a fresh extraction. Pattern checks cannot detect every identifier. No license has been selected.
+Keep private configuration in the ignored local directory. Never embed secrets in APKs. Before publishing, review staged changes, commit identity and history. Run `python tools/review.py --zip`, inspect the archive and test a fresh extraction. Pattern checks cannot detect every identifier. Include the [MIT License](LICENSE) and copyright notice in distribution packages.

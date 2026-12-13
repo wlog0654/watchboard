@@ -16,7 +16,8 @@
     "chat": "android/src/ReplyWatch.java",
     "tests": "tests/test_board.py",
     "allowlist": "public-files.json",
-    "overview_en": "README.en.md"
+    "overview_en": "README.en.md",
+    "license": "LICENSE"
   },
   "offline_checks": [
     [
@@ -59,5 +60,6 @@
     "push": "--live --push",
     "chat": "live config + runtime opt-in + accessibility permission",
     "publish": false
-  }
+  },
+  "license": "MIT"
 }

@@ -49,7 +49,7 @@ def collect():
         f = ROOT / name
         if not f.is_file() or f.resolve() != f or f.relative_to(ROOT).as_posix() != name or ".." in f.parts:
             raise SystemExit("Unsafe file path")
-        if f.suffix not in {".md", ".xml", ".svg", ".json", ".java", ".py", ".yml"} and name not in {".gitignore", ".gitattributes"}:
+        if f.suffix not in {".md", ".xml", ".svg", ".json", ".java", ".py", ".yml"} and name not in {".gitignore", ".gitattributes", "LICENSE"}:
             raise SystemExit("File type outside publication policy")
         content = f.read_bytes()
         issue = inspect(content.decode("utf-8"))

@@ -3,6 +3,7 @@
   ".github/workflows/check.yml",
   ".gitignore",
   "AGENTS.md",
+  "LICENSE",
   "PRIVACY.md",
   "README.en.md",
   "README.md",

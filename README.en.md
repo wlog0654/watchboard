@@ -102,3 +102,7 @@ Example task for an agent:
 > Read AGENTS.md and project.json. Add a synthetic regression test showing that contradictory stock flags cannot trigger an alert. Run the offline checks and report changes and untested behavior. Do not use the network, private configuration or devices.
 
 Run `python tools/review.py` to check the [public file list](public-files.json). Review the diff manually before publication. Keep private builds, exports, credentials and signing material out of version control.
+
+## License
+
+Watchboard is licensed under the [MIT License](LICENSE). Include the copyright and permission notices in all copies or substantial portions of the software.
