@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" role="img">
+<title>Synthetic example | Rate over time, UTC</title>
+<rect width="960" height="340" fill="#0e1825" rx="18"/>
+<g font-family="system-ui,sans-serif" font-size="14" fill="#a9bfd4">
+<text x="34" y="42" font-size="20" fill="white">Watchboard   /   Synthetic example</text>
+<text x="926" y="42" text-anchor="end">8 valid   ·   1 errors   ·   UTC</text>
+<path stroke="#28384b" d="M92 80H917"/>
+<text x="78" y="85" text-anchor="end">74.0%</text>
+<path stroke="#28384b" d="M92 129H917"/>
+<text x="78" y="134" text-anchor="end">70.8%</text>
+<path stroke="#28384b" d="M92 178H917"/>
+<text x="78" y="183" text-anchor="end">67.5%</text>
+<path stroke="#28384b" d="M92 227H917"/>
+<text x="78" y="232" text-anchor="end">64.2%</text>
+<path stroke="#28384b" d="M92 276H917"/>
+<text x="78" y="281" text-anchor="end">61.0%</text>
+<text x="92.0" y="313" text-anchor="start">01-01 08:00</text>
+<text x="298.25" y="313" text-anchor="middle">01-01 08:10</text>
+<text x="504.5" y="313" text-anchor="middle">01-01 08:20</text>
+<text x="710.75" y="313" text-anchor="middle">01-01 08:30</text>
+<text x="917.0" y="313" text-anchor="end">01-01 08:40</text>
+<polyline stroke="#56e3c1" stroke-width="3" fill="none" points="92.00,245.85 195.12,200.62 298.25,208.15 401.38,155.38"/>
+<path stroke="#ffb560" stroke-width="3" d="M504.50 80V276"/>
+<polyline stroke="#56e3c1" stroke-width="3" fill="none" points="607.62,140.31 710.75,110.15 813.88,132.77 917.00,162.92"/>
+</g>
+</svg>

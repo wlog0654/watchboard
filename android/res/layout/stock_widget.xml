@@ -1,0 +1,14 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:gravity="center_vertical" android:paddingHorizontal="14dp"
+    android:paddingVertical="6dp" android:background="@drawable/widget_background">
+    <TextView android:id="@+id/widget_stock" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="等待补货" android:textColor="#CED6D0" android:textSize="16sp" android:textStyle="bold"
+        android:maxLines="1" android:ellipsize="end" />
+    <TextView android:id="@+id/widget_rate" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="通过率 —" android:textColor="#F1F5F2" android:textSize="23sp" android:textStyle="bold"
+        android:maxLines="1" android:ellipsize="end" />
+    <TextView android:id="@+id/widget_update" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="点按打开监控" android:textColor="#A5B0A8" android:textSize="10sp"
+        android:maxLines="1" android:ellipsize="end" />
+</LinearLayout>

@@ -1,0 +1,7 @@
+{
+  "package": "dev.example.chat",
+  "url": "https://chat.example.invalid/rooms/demo",
+  "title": "Example room",
+  "marker": "Room menu",
+  "incoming": "Received at "
+}

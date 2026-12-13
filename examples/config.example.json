@@ -1,0 +1,7 @@
+{
+  "slug": "sample-item",
+  "stock_url": "https://inventory.example.invalid/items/sample-item",
+  "rate_url": "https://metrics.example.invalid/rate",
+  "page_url": "https://inventory.example.invalid/view/sample-item",
+  "chat": null
+}

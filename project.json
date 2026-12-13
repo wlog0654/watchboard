@@ -1,0 +1,63 @@
+{
+  "name": "Watchboard",
+  "schema_version": 1,
+  "default_mode": "offline",
+  "python": ">=3.10",
+  "dependencies": [],
+  "entrypoints": {
+    "overview": "README.md",
+    "agents": "AGENTS.md",
+    "privacy": "PRIVACY.md",
+    "setup": "docs/setup.md",
+    "contracts": "docs/contracts.md",
+    "inventory": "android/src/StockResponse.java",
+    "sampling": "android/src/RateSampler.java",
+    "storage": "android/src/PassRateHistory.java",
+    "chat": "android/src/ReplyWatch.java",
+    "tests": "tests/test_board.py",
+    "allowlist": "public-files.json",
+    "overview_en": "README.en.md"
+  },
+  "offline_checks": [
+    [
+      "python",
+      "tools/board.py"
+    ],
+    [
+      "python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    [
+      "python",
+      "tools/review.py"
+    ]
+  ],
+  "expected_demo": {
+    "mode": "offline",
+    "available": false,
+    "rate_percent": 68.5
+  },
+  "optional_build": {
+    "command": [
+      "python",
+      "tools/build.py"
+    ],
+    "requires": [
+      "JDK 17",
+      "Android platform 34",
+      "Build Tools 35.0.0"
+    ],
+    "output": "build/demo-unsigned.apk"
+  },
+  "external_effects": {
+    "network": "--live",
+    "push": "--live --push",
+    "chat": "live config + runtime opt-in + accessibility permission",
+    "publish": false
+  }
+}
